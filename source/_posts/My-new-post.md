@@ -6,7 +6,7 @@ tags:
 
 
 
-### This is a custom post by prabin.
+### About Earth.
 
 
 The world generally refers to the Earth, the third planet from the Sun, which is the only known celestial body to sustain life due to its abundant water, air, and mild climate. ⁠ Often called the "blue planet" because it appears blue from space, Earth is a complex ecosystem comprising 70% water and 30% land, featuring diverse landscapes such as mountains, oceans, forests, and deserts. ⁠
